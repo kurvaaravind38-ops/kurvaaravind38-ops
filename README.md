@@ -50,13 +50,6 @@ I'm **Kurva Aravind**, an aspiring software developer passionate about programmi
 - 🚗 Damaged cars and buses for cover.
 - 📱 Mobile-friendly controls.
 - ⚡ Gameplay optimization.
-
-<p align="center">
-  <a href="http://127.0.0.1:8123/">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00C9A7?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
 ---
 ## 🌱 Currently Learning
 
